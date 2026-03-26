@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Espresso</title>
+    <link rel="stylesheet" href="./styles/stylecarteira.css" />
+  </head>
+  <body>
+    <header class="cabecario">
+      <img src="./img/renda.png" alt="Renda" class="cabecario-renda" />
+      <h1 class="cabecario-nome">Carteirinha de fã</h1>
+      <p class="cabecario-paragrafo">Você realmente é fã dela?</p>
+      <a href="index.html"
+        ><img
+          src="./img/martini1.png"
+          alt="Imagem de um café."
+          width="800px"
+          class="cabecario-img"
+      /></a>
+    </header>
+    <hr class="linha" />
+    <main class="carteira">
+      <h2>Faça sua carteirinha de fã</h2>
+      <form>
+        <fieldset>
+          <section class="carteira-sec">
+            <legend>Carteirinha</legend>
+            <label for="name">Nome:</label><br />
+            <input
+              type="text"
+              name="nome"
+              id="nome"
+              placeholder="Digite o seu nome"
+              required
+            /><br />
+            <label for="data">Fã desde:</label><br />
+            <input type="date" name="data" id="data" required /><br />
+            <label for="comentario">Músicas que mais ama:</label><br />
+            <textarea
+              name="comentario"
+              id="comentario"
+              placeholder="Digite aqui..."
+              cols="70"
+              rows="11"
+            ></textarea
+            ><br />
+            <button class="botoes2" type="submit">Concluído</button>
+          </section>
+        </fieldset>
+      </form>
+
+      <button class="botoes1" onclick="alert('Carteirinha feita!')">
+        Fazer carteirinha
+      </button>
+
+      <img
+        src="./img/azul.png"
+        alt="Sabrina Carpenter deitada"
+        width="1100px"
+      />
+    </main>
+    <footer>
+      <nav class="botoes">
+        <a href="carteira.html">Carteirinha de fã</a>
+        <a href="curiosidades.html">Curiosidades</a>
+      </nav>
+      <p class="copy">
+        &Copy Sobre Sabrina Carpenter. Todos os direitos reservados.
+      </p>
+      <p class="copy2">
+        Para conhecer mais sobre mim
+        <a
+          href=" https://isadorafarias-eng.github.io/portfolio/"
+          class="footer-link"
+          target="_blank"
+          >clique aqui.</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>

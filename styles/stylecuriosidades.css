@@ -1,0 +1,43 @@
+@import url('style.css');
+
+.img1{
+    border-radius: 20px;
+    margin-left: 80px;
+    margin-top: 30px;
+}
+
+.curiosidade2{
+    margin-top: 700px;
+}
+
+.img2{
+    border-radius: 20px;
+    margin-left: 80px;
+    margin-top: -350px;
+}
+
+.curiosidade3{
+    margin-top: 500px;
+}
+
+.img3{
+    border-radius: 20px;
+    margin-left: 80px;
+    margin-top: -350px;
+}
+
+.curiosidade4{
+    margin-top: 300px;
+}
+
+.img4{
+    border-radius: 20px;
+    margin-left: 80px;
+    margin-top: -200px;
+}
+
+
+footer{
+    margin-top: 200px;
+}
+

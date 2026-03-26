@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #b4e9f8;
+}
+
+.cabecario{
+    background-color: #f9f0c3;
+    text-align: center;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 170px
+}
+
+.cabecario-renda{
+    margin-top: -30px;
+}
+
+.cabecario-nome{
+    font-family: "Great Vibes", cursive;
+    color: #4a290e;
+    font-size: 70px;
+    font-weight: 400;
+    margin-top: -800px;
+}
+.cabecario-paragrafo{
+    font-family: "Fraunces", serif;
+    color: #c5835f;
+    font-size: 30px;
+    padding-left: 150px;
+    margin-top: -10px;
+}
+
+.cabecario-img{
+    display: flex;
+    transform: translate3d(-160px, -255px, 0px);
+}
+
+.linha{
+    color: #0e1f43;
+}
+.musica1{
+    font-family: "Great Vibes", cursive;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 500;
+    color: #152d62;
+    font-size: 60px;
+}
+.foto1{
+    margin-left: -130px;
+    display: flex;
+    margin-top: -80px;
+}
+.musica2{
+    font-family: "Great Vibes", cursive;
+    text-align: center;
+    margin-top: 150px;
+    font-weight: 500;
+    color: #152d62;
+    font-size: 60px;
+    margin-bottom: -130px;
+}
+.foto2{
+    margin-left: -143px;
+    display: flex;
+    margin-top: 80px;
+}
+
+.musica3{
+    font-family: "Great Vibes", cursive;
+    text-align: center;
+    margin-top: 150px;
+    font-weight: 500;
+    color: #152d62;
+    font-size: 60px;
+    margin-bottom: -130px;
+}
+
+.foto3{
+    margin-left: -143px;
+    margin-top: 80px;
+}
+
+h2{
+    display: flex;
+    margin-left: 650px;
+    margin-top: -400px;
+    font-size: 30px;
+    color: #152d62;
+}
+
+.caixa{
+    margin-top: 150px;
+    padding: 50px;
+    border: none;
+}
+
+.caixa-p{
+    font-size: 40px;
+    font-family: "Great Vibes", cursive;
+    color: #0e1f43;
+}
+
+textarea{
+    background-color: #f9f0c3;
+    border-radius: 2px;
+    border: 2px solid #4a290e;
+    width: 100%;
+}
+
+.caixa input{
+    display: block;
+    padding-bottom: 10px;
+}
+
+.copy{
+    margin-top: 80px;
+    font-size: 20px;
+    color: #4a290e;
+}
+
+.copy2{
+    font-size: 20px;
+    color: #4a290e;
+}
+
+.footer-link{
+    color: #4a290e;
+    text-decoration: none;
+}
+
+.footer-link:hover{
+    text-decoration: underline;
+}
+footer{
+    background-color:#f9f0c3;
+    text-align: center;
+    margin-top: 150px;
+    padding: 150px;
+}
+
+.botoes{
+    margin: auto;
+    padding-right: 20px;
+    font-family: "Great Vibes", cursive;
+    font-weight: 300;
+    font-size: 25px;
+}
+
+.botoes a{
+    padding: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    background-color:#4a290e;
+    border-radius: 10px;
+    box-shadow: 0px 1px 1px;
+    color: #c5835f;
+}
+
+.botoes a:hover{
+    background-color:#152d62;
+    color:#0e1f43;
+    border-radius: 10px;
+    box-shadow: 0px 1px 1px;
+}
+
+
+

@@ -1,0 +1,71 @@
+@import url('style.css');
+
+.carteira{
+    display: block;
+    transform: translate3d(80px, 400px, 0px);
+    margin-top: -100px;
+    
+}
+
+h2{
+    font-family: "Great Vibes", cursive;
+    font-size: 40px;
+    font-weight: 400;
+    padding-right: -600px;
+}
+
+fieldset{
+    width: 80%;
+    border: 2px solid #09175d;
+    border-radius: 5px;
+    background-color: #f9f0c3;
+}
+
+.carteira-sec{
+    padding: 10px;
+    color: #c5835f;
+    font-family: "Fraunces", serif;
+    font-size: 20px;
+}
+.botoes1{
+    padding: 10px;
+    margin-top: 10px;
+    border: 2px solid #020e47;
+    border-radius: 2px;
+    background-color: #09175d;
+    font-family: "Fraunces", serif;
+    color: #96a6f9;
+    cursor: pointer;
+    width: 80%;
+}
+
+.botoes2{
+    padding: 10px;
+    margin-top: 10px;
+    border: 2px solid #020e47;
+    border-radius: 2px;
+    background-color: #09175d;
+    font-family: "Fraunces", serif;
+    color: #96a6f9;
+    cursor: pointer;
+    width: 100%;
+}
+
+footer{
+    margin-top: 350px;
+}
+
+textarea{
+    background-color: #b4e9f8;
+    border-radius: 2px;
+    border: 2px solid #4a290e;
+}
+
+input[type="text"], input[type="email"], input[type="date"]{
+    width: 100%;
+    padding: 8px;
+    border-radius: 2px;
+    border: solid 2px #4a290e;
+    outline: none;
+    background-color: #b4e9f8;
+}
